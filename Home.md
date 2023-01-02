@@ -16,7 +16,7 @@ SpaceLog's Discord Slash Command's
       /pikachu
       Random Pikachu Gif
      
-       /kangaroo
+      /kangaroo
       Get A Random Kangaroo Fact
 
       /joke
