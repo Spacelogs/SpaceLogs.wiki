@@ -6,11 +6,9 @@ SpaceLog's Discord Slash Command's
 
       /dog
       Get A Random Dog Fact
-        
-        
-       /hypixel
-       Get A Stats For Hypixel
 
+      /hypixel
+      Get A Stats For Hypixel
 
       /mineplex
       Get A Stats For Mineplex
