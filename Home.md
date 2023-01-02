@@ -24,4 +24,10 @@ SpaceLog's Discord Slash Command's
       /joke
       Get The bot to tell you a random joke
 
+      /serverstats
+      Show Stats For Server
+      
+      /botinfo
+      This command is used for getting information about the bot
+
 
