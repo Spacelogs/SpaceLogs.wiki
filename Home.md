@@ -28,4 +28,10 @@ SpaceLog's Discord Slash Command's
       /botinfo
       This command is used for getting information about the bot
 
+      /itemshop
+      This command is comming soon
+
+      /fnstats
+      This command is comming soon
+
 
